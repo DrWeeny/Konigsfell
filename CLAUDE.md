@@ -5,7 +5,28 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 # Königsfell
 
 Contexte de travail pour Claude + **journal de conception** (garder la trace des décisions et de leur raison).
-Les conventions générales du projet sont dans [.github/copilot-instructions.md](.github/copilot-instructions.md) — ce fichier ne les répète pas.
+Campagne JDR *dark urban fantasy* Renaissance, en français, système D10 maison (testé auparavant en D&D 5e) ; arcs d'environ 24 sessions de 3–4 h.
+
+---
+
+## Style rédactionnel
+
+- **Côté MJ** : court, actionnable, en listes et tableaux ; on doit tout comprendre sans ouvrir un second document.
+- **Côté joueurs** : narratif et immersif, avec des **inserts de lore** (italique ou bloc cité).
+- **Redondance MJ / joueurs voulue** : le Manuel du maître doit se suffire à lui-même.
+
+## Géographie canonique (monde en miroir)
+
+| Dans l'univers | Inspiration réelle |
+|---|---|
+| Empire d'Alammania | Saint-Empire (Allemagne, époque Charles Quint) |
+| Königsfell | Italie du Nord (Venise, Florence) — cité de la campagne |
+| Suellie | France |
+| Chimera | Est (Ukraine), cultures tribales |
+| Primordie | Danemark et Nord tempéré, royaume elfe |
+| Royaumes Perdus | Russie, arctique |
+| Pays d'Akkadie | Mésopotamie, Empire d'Akkad ; au sud de Königsfell |
+| Nouveau Monde | Petite portion des Amériques, frontière récente |
 
 ---
 
@@ -17,6 +38,7 @@ Les conventions générales du projet sont dans [.github/copilot-instructions.md
 - **Une seule source, deux sorties** (cible) : balises Pandoc dans le Markdown.
   - `::: mj` … `:::` → réservé au Manuel du maître
   - `::: dev` … `:::` → note de conception, retirée des deux manuels
+  - Ces balises sont déjà en usage dans plusieurs fichiers : les respecter en éditant (ne pas sortir un secret d'un bloc `mj`).
 
 ## Dossiers
 
@@ -33,12 +55,12 @@ Les conventions générales du projet sont dans [.github/copilot-instructions.md
   `python outils/transcrire.py mix "<fichier>" -o <sortie> --arc purge` (voix mélangées).
   Les noms soufflés à Whisper suivent `dev/sessions/noms.md`. Les sorties restent hors du dépôt.
 - `outils/simuler_combat.py` : Monte-Carlo du round D10 pour calibrer une rencontre (`python outils/simuler_combat.py -n 2000 --pv 8`) ; profils de PJ et rencontres en tête de fichier.
-- `README.md` et la structure de `.github/copilot-instructions.md` sont en retard (pas de `blocs/`, ni de `competences.md`, `armurerie.md`…) : se fier à l'arborescence réelle.
+- L'arborescence de `README.md` est en retard (pas de `blocs/`, ni de `competences.md`, `armurerie.md`…) : se fier à l'arborescence réelle. `bestiaire/creatures.md` est un squelette vide ; le bestiaire réel est `mj/bestiaire.md`.
 
 ## Canon à ne pas « corriger »
 
 - **11 Comtes de la Croisade**, dont **Kette (= Überlieben)**, considéré comme mort → **10 Comtes** gouvernent aujourd'hui. Les deux chiffres sont justes selon le contexte.
-- L'utilisateur tape ses **prompts** sans accents (clavier US) : **tous les documents** du dépôt s'écrivent avec accents et graphies canoniques — `Königsfell`, `Göre`, `Überlieben`, `Erlöser`. Seuls les noms de fichiers restent en ASCII. Cette règle prime sur `copilot-instructions.md`, qui tolère les brouillons sans accents.
+- L'utilisateur tape ses **prompts** sans accents (clavier US) : **tous les documents** du dépôt s'écrivent avec accents et graphies canoniques — `Königsfell`, `Göre`, `Überlieben`, `Erlöser`. Seuls les noms de fichiers et de dossiers restent en ASCII (`konigsfell-ville.md`). Pas de brouillon sans accents dans le dépôt.
 
 ## Règles : principe directeur
 
@@ -99,12 +121,12 @@ Quand une décision change : ajouter une entrée datée dans `dev/journal.md`, p
 - **Hahn, Göre, Kette** : pupilles de l'Empereur. **Kette = Überlieben = Maître des rêves**, réfugié dans le **Rêve** créé par **Zeichen** (Comte Présage). Siège de Comte vacant, élection par l'Hydre (jamais joué).
 - **Willensein Sieben** (« Willen ») : fils d'Arhedell, Empereur non élu, populaire ; le camp **Vauburg** fait traîner le vote. Le Serment impérial ne lie que les mages puissants.
 - **Hans d'Aragon** = « le duc » : il finance en secret le meurtre de l'Empereur. **Auge** finance les opposants, jamais un meurtre.
-- **Calendrier** : l'Empereur à J+30, le Jubilé à J+45.
+- **Calendrier souple** : l'Empereur vers J+30, le Jubilé vers J+45 ; le MJ avance ou retarde l'Empereur (et l'orque de l'arène) selon les quêtes et le rythme.
 - **Orques** fongiques (reine *Physarum*) ; leur noyade = le tsunami de la Croisade ; l'orque « apaiseur » de la cathédrale est un prédateur. **Suifs** (Pic des Empalés) ; **End Station** (onzième étage = néant, portail vers le Rêve).
 - **Tuer Kette** demande l'**arme de l'Arbre de Métal** (l'Autre Épée : cinq branches de fer, chacune arrachée change un destin) ; l'épée-arbre du rêve de Ketnis en était l'indice.
 - **La Nuit** : née du pouvoir des dragons morts qui pèse sur le territoire et du Roi de la Nuit ; ses créatures sont des korrigans, cruels ou bienfaisants, dans le gris ; l'Empire y voit une corruption et la déteste. S'en faire une alliée est un choix (Lucie).
 - **Lucie** : maîtresse du cauchemar, l'Iggigi du Rêve ; ses pouvoirs et ses dons disparaissent avec le Rêve. **Göre** : ses doubles sont sa chair accumulée et modelée ; elle est la somme de tous.
-- Orthographe fixée : **Assur Sandergul**, **Comte Morgenwelle** (fondateur de l'Eau Calme). **Godwelle** : le tsunami de la Croisade, qui a changé le cours de la guerre. Brainstorm ChatGPT écarté : le dépôt fait foi.
+- Orthographe fixée : **Assur Sandergul**, **Comte Morgenwelle** (fondateur de l'Eau Calme). **Godwelle** : le tsunami de la Croisade, qui a changé le cours de la guerre. **Alammania**, **Glockenturm**, **Erlöser** invariable. Kette, jeune, était un **faune** ; **Procyon** est l'ange d'Ewald. Brainstorm ChatGPT écarté : le dépôt fait foi.
 - **ouvert** — Nowitzki ; apprentis rivaux de l'épisode 21.
 
 ### Campagne et méthode

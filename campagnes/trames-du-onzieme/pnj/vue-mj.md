@@ -25,7 +25,7 @@
 - A dirigé l'espionnage impérial pendant toute la durée des Croisades
 - La guerre l'a poussée aux confins de ses pouvoirs mentaux — son esprit ne s'est jamais vraiment remis
 - **La Purge :** a massacré 100 marchands (hommes, femmes, enfants) et enfoui les corps dans un puits
-- Consciente d't avoir dépassé une limite — paie un prêtre akkadien (Ussuru) via doppelganger pour entretenir une chapelle sur le puits. Jamais en personne.
+- Consciente d'avoir dépassé une limite — paie un prêtre akkadien (Ussuru) via doppelganger pour entretenir une chapelle sur le puits. Jamais en personne.
 - Ses doppelgangers circulent en permanence dans la ville à sa place
 - La véritable Göre sort rarement
 
@@ -408,7 +408,7 @@
 ## 📎 Tableau des Connexions
 
 ```
-Gore ──────────────────────── Ussuru (paie via doppelganger)
+Göre ──────────────────────── Ussuru (paie via doppelganger)
  │                               │
  │                           Temple des Cris
  │                               │

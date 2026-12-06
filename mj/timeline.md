@@ -321,7 +321,7 @@ L'Empereur **Arhedell Sixte** abdique — il est toujours vivant — et confie l
 **Le Vote repoussé :**
 - Le candidat rival, **Rodolphe Vauburg**, d'une autre dynastie (famille humaine), a **moins d'influence** : son camp cherche à **gagner du temps**
 - Les partisans des Vauburg font repousser le vote et travaillent **lentement, dans l'ombre**, à déstabiliser l'autorité du fils et à le rendre **illégitime** à force d'attendre
-- Certains vont plus loin : **Hans d'Aragon**, « le duc », frère de Jeanne la Folle, déchu en Alamania, jaloux des Comtes dont le pouvoir dépasse son titre pourtant plus prestigieux, a sombré dans la sédition. En public, il réclame un vrai vote ; en secret, il **finance le meurtre de l'Empereur** (le feu grégeois du *Bal des Armes*, scénario 02) pour obtenir ensuite un vote qui lui soit favorable. Pendant qu'il prépare l'attentat, sa doublure Stefano tient le rallye des Enfants de la Lune
+- Certains vont plus loin : **Hans d'Aragon**, « le duc », frère de Jeanne la Folle, déchu en Alammania, jaloux des Comtes dont le pouvoir dépasse son titre pourtant plus prestigieux, a sombré dans la sédition. En public, il réclame un vrai vote ; en secret, il **finance le meurtre de l'Empereur** (le feu grégeois du *Bal des Armes*, scénario 02) pour obtenir ensuite un vote qui lui soit favorable. Pendant qu'il prépare l'attentat, sa doublure Stefano tient le rallye des Enfants de la Lune
 - Une partie de la noblesse de Königsfell soutient Vauburg et voit le blocus comme un affront (Serpentino Imondi)
 
 **Conséquence sur le Serment Impérial :**
@@ -388,7 +388,7 @@ Nouveau plan du tueur :
 
 ### Jour +30 à +45 : l'Empereur et le Jubilé Impérial
 
-- L'Empereur arrive vers **J+30**, le Jubilé suit vers **J+45** (calendrier de CGI, retenu en 2026-10-11). Le MJ peut toujours reculer la date en invoquant des intempéries
+- L'Empereur arrive vers **J+30**, le Jubilé suit vers **J+45** (calendrier de CGI, retenu en 2026-10-11). **Ces dates sont souples** : le MJ joue sur l'imprécision de l'arrivée de l'orque (la créature livrée pour l'arène) ou d'un Empereur en retard ou en avance (intempéries, route, affaires de l'Empire), selon les quêtes en cours et le rythme de la table
 - Célébration du Jubilé de l'Empire à Königsfell
 - **Une créature du Nouveau Monde sera livrée** — combat d'arène prévu par l'Empereur
 - Première rencontre formelle avec **Comte Hahn** qui évalue les PJ pour de futures missions

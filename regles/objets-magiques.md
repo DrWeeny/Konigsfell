@@ -100,7 +100,7 @@ Les objets magiques **légaux**, que tout le monde croise.
 | **Sceaux officiels** | du cuivre à la météorite : voir l'[Armurerie](armurerie.md#les-sceaux-officiels) |
 | **Menotte du Silence** | un bracelet que seul le Silence ouvre et ferme ; on le repère à distance. Au bal, il punissait chaque « oui » ou « non » prononcé (−1 PV). L'enlever sans clef : un jet de DC à 10+ avec un outil spécial, et le bracelet signale encore où il est |
 | **Boîte à portraits** | autorisée par le Comte Auge : elle fixe une image au flash. Les premiers journalistes de Königsfell en ont une, et elle fait peur à ceux qui ont un visage à cacher |
-| **Parchemin** | un sort, lancé une fois, sans le connaître ([Magie](magie.md#apprendre-des-sorts)). Ceux de Hans d'Aragon donnaient son visage : une illusion, pas une peau ; *Lumière d'Ewald* la dissipe |
+| **Parchemin** | un sort, lancé une fois, sans le connaître ([Magie](magie.md#apprendre-des-sorts)). Hans d'Aragon, noble et opposant connu de l'Empereur, n'est pas mage : il a appris la discrétion et achète des parchemins de déguisement par dizaines pour ses doublures. Chacun donne son visage à qui le lit : une illusion, pas une peau ; *Lumière d'Ewald* la dissipe |
 
 ---
 
@@ -232,7 +232,7 @@ Un gant. Dans la paume de la main libre, son porteur fait apparaître une **bala
 **Le cœur exposé.** Tant qu'un serment tient, son cœur bat dans la balance, hors de son corps. On peut le frapper : l'armure ne le protège pas, seule la garde, et il compte comme un **point faible**.
 
 ::: dev
-**Simplifié (2026-10-18).** L'artefact prévu pour Ketnis, jugé « un peu trop compliqué » par le MJ : à la table il suivait les règles de Pathfinder (dissipation suprême, facteur d'arme, guérison accélérée 5). Au D10 : une charge par round au plus, trois pouvoirs par serment, la dissipation suprême devient une dissipation de pièce ; la guérison accélérée tombe à 1 PV par round (le soin magique est tabou, mais c'est un objet d'Ewald). Abadar devient **Ewald**, qui le remplace dans le canon. À rapprocher de Procyon, l'ange d'Abadar dépouillé de ses ailes (Le Sucret, épisode 23).
+**Simplifié (2026-10-18).** L'artefact prévu pour Ketnis, jugé « un peu trop compliqué » par le MJ : à la table il suivait les règles de Pathfinder (dissipation suprême, facteur d'arme, guérison accélérée 5). Au D10 : une charge par round au plus, trois pouvoirs par serment, la dissipation suprême devient une dissipation de pièce ; la guérison accélérée tombe à 1 PV par round (le soin magique est tabou, mais c'est un objet d'Ewald). Abadar devient **Ewald**, qui le remplace dans le canon. À rapprocher de Procyon, l'ange d'Ewald dépouillé de ses ailes (Le Sucret, épisode 23).
 :::
 
 ### L'armure ancienne akkadienne

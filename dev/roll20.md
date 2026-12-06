@@ -29,12 +29,12 @@
 
 ## Quêtes
 
-Le Mystérieux Vin · Le Journal de Königsfell · La Cérémonie de Maester · Le Pite des Empalés · La Peste du Nouveau Monde · Cinq Erlöser · Luba Bellua – Mamie Yao · Les Assassins au poison de rage · Le livre de bord de Fremde Schäfer · Le Suicide de Glockentorm ⚠ · Les Desseins du Douceâtre · Le Cristal mystérieux des hommes-lézards · Combat pour les Comtes jumeaux · L'Origine des striges des tombeaux · Le Bal des Imondi · L'Autre Destin · L'Arbre iridescent · Étudier les orques · Un vampire ? (deux notes) · La Secte de la Lune d'argent · Les Cigares de la promotion · Le Cadeau pour l'Empereur · Un orque pour le Comte Gelieber · Un orque pour Fremde Schäfer · Le Mystérieux Métal – Palladium · End Station · L'Orpheline Gouffre, les Iggigi
+Le Mystérieux Vin · Le Journal de Königsfell · La Cérémonie de Maester · Le Pite des Empalés · La Peste du Nouveau Monde · Cinq Erlöser · Luba Bellua – Mamie Yao · Les Assassins au poison de rage · Le livre de bord de Fremde Schäfer · Le Suicide de Glockenturm · Les Desseins du Douceâtre · Le Cristal mystérieux des hommes-lézards · Combat pour les Comtes jumeaux · L'Origine des striges des tombeaux · Le Bal des Imondi · L'Autre Destin · L'Arbre iridescent · Étudier les orques · Un vampire ? (deux notes) · La Secte de la Lune d'argent · Les Cigares de la promotion · Le Cadeau pour l'Empereur · Un orque pour le Comte Gelieber · Un orque pour Fremde Schäfer · Le Mystérieux Métal – Palladium · End Station · L'Orpheline Gouffre, les Iggigi
 
 ## Quêtes finies ou refusées
 
 Des Akkadiens pour l'exploration · Malade ? · Étouffer l'affaire du meurtre · Trouver un apprenti · End Station · Rendez-vous avec le Comte Hahn · Rendez-vous au Poney mélomane · Retrouver la Comtesse Zotten à End Station · Reporter au Guet
 
 ::: dev
-Les quêtes recoupent les blocs (`campagnes/trames-du-onzieme/blocs.md`) et les scénarios : à l'import, rattacher chaque note à son bloc ou en faire une accroche. ⚠ *Glockentorm* : `noms.md` note *Glockenturm* comme incertain.
+Les quêtes recoupent les blocs (`campagnes/trames-du-onzieme/blocs.md`) et les scénarios : à l'import, rattacher chaque note à son bloc ou en faire une accroche. *Glockenturm* (« clocher ») retenu le 2026-12-06, au lieu de *Glockentorm*.
 :::

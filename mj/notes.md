@@ -10,19 +10,19 @@ Chaque hook peut être exploré indépendamment et pivoter vers plusieurs tonali
 
 ---
 
-### 🌊 HOOK 1 : Les Erlösers Qui Grandissent
+### 🌊 HOOK 1 : Les Erlöser Qui Grandissent
 
 **Accroche :**
-Les Erlösers de la cathédrale se manifestent de plus en plus fort. La Custodia prétend surveiller le phénomène depuis des décennies — il est lent mais mesurable. Certains mages craignent un **cataclysme sans précédent**, d'autres y voient une exagération.
+Les Erlöser de la cathédrale se manifestent de plus en plus fort. La Custodia prétend surveiller le phénomène depuis des décennies — il est lent mais mesurable. Certains mages craignent un **cataclysme sans précédent**, d'autres y voient une exagération.
 
 **Directions possibles :**
 
 | Saveur | Concept | Hooks Initiaux |
 |---|---|---|
-| 🔍 **Enquête** | Vérifier les données Custodia — les rapports sont-ils vrais ou falsifiés ? | Archives du temple, entretien MJ Custodia, étude des Erlösers eux-mêmes |
+| 🔍 **Enquête** | Vérifier les données Custodia — les rapports sont-ils vrais ou falsifiés ? | Archives du temple, entretien MJ Custodia, étude des Erlöser eux-mêmes |
 | 🗺️ **Quête d'artefact** | Trouver l'**Oracle** (arbre de métal ancien) pour consulter sur le vrai danger | Vieux textes akkadiens, cartographe retraité, piste vers ruines |
-| ⚔️ **Piraterie** | Un équipage suellien veut récupérer les Erlösers pour en faire arme biologique | Abordage, course contre Die Rostra, négociation |
-| 🕯️ **Akkadien** | Rite ancien permettant de calmer/communiquer avec les Erlösers | Prêtre akkadien caché, sacrifice rituel, connexion Kette |
+| ⚔️ **Piraterie** | Un équipage suellien veut récupérer les Erlöser pour en faire arme biologique | Abordage, course contre Die Rostra, négociation |
+| 🕯️ **Akkadien** | Rite ancien permettant de calmer/communiquer avec les Erlöser | Prêtre akkadien caché, sacrifice rituel, connexion Kette |
 | 🎭 **Intrigues politiques** | Custodia exagère pour rester pertinente ? Morgenwelle cache quelque chose ? | Suspicion interne, jeu de factions |
 
 **Lieux clés :** Cathédrale Überlieben, Archives Eau Calme, ruines potentielles, sanctuaire akkadien.

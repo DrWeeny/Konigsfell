@@ -136,7 +136,7 @@ Les packs sont décrits dans l'[Armurerie](armurerie.md).
 
 ## Émissaire / Diplomate de Cour
 
-**Origine :** familles nobles d'Alamannia, ambassades, entourage d'un Comte.
+**Origine :** familles nobles d'Alammania, ambassades, entourage d'un Comte.
 
 **Rôle social :** représenter, négocier, intriguer.
 

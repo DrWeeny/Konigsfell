@@ -32,7 +32,7 @@
 - **Betrachten (le)** : la guilde des Contemplations, des bardes et des mages de l'Art ; à l'oral, ses Maesters sont des *Begabung* (Talents) et ses Archimages des *Wunderkind* (Prodiges). Voir [Les Guildes](guildes.md#le-betrachten--la-guilde-des-contemplations).
 - **Fluchkrieger** : mage tacticien de l'Eau Calme, qui sert dans l'armée ou la marine ; on dit aussi un *Sortilège*.
 - **Maester** : mage prestigieux de l'Eau Calme ; la guilde en compte cinquante, sous dix Archimages.
-- **Custodia** : branche de l'Eau Calme chargée de la veille autour des Erlösers, de la cathédrale et des visiteurs ; fonction réelle, mais prestige jugé artificiel.
+- **Custodia** : branche de l'Eau Calme chargée de la veille autour des Erlöser, de la cathédrale et des visiteurs ; fonction réelle, mais prestige jugé artificiel.
 - **Die Rostra** : branche navale et militaire de l'Eau Calme ; fer de lance des expéditions vers le Nouveau Monde.
 - **Sturmbrecher** : mage de proue, briseur de vagues et combattant naval ; titre le plus visible de Die Rostra.
 - **Seekmeister** : mage navigateur d'élite, capable de conduire un navire dans les pires tempêtes et de trouver route et ressources en mer ouverte.

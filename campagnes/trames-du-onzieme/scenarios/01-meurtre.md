@@ -426,7 +426,7 @@ Le rituel avance pendant que les PJ enquêtent. Comptez une case par scène d'en
 - Le tueur est instrumentalisé par le **Codex Inspirationem** — il pense agir librement mais le Codex escalade ses ambitions de manière calculée
 - Göre est techniquement **responsable** de La Purge — cette enquête pourrait la déstabiliser politiquement si les PJ font le lien
 - **Trompette / Antonio il Pazzo** est un fil majeur à ne pas lâcher — vendeur de poisons exotiques, peut mener vers des arcs plus larges
-- L'**arrivée de l'Empereur** (J+30) puis le **Jubilé Impérial** (J+45) créent une pression narrative naturelle ; la date peut reculer (intempéries)
+- L'**arrivée de l'Empereur** (J+30) puis le **Jubilé Impérial** (J+45) créent une pression narrative naturelle ; les dates sont souples : l'Empereur peut arriver en retard ou en avance, selon les quêtes et le rythme de la table
 
 ::: dev
 **Joué deux fois (2020), deux issues.** Le Sucret (épisodes 2 et 3) : enquête bureaucratique en deux groupes, piste de l'horloge trouvée, rituel interrompu, Giorgio tué. CGI (épisodes 1 à 3, débutants) : un PJ donne ses vrais papiers au guet, deux meurtres de PNJ (l'avocat Suel, l'écuyer Gontrad), un PJ arrêté puis libéré par le Rêve, rituel mené à terme, Giorgio fusionné. Ce document intègre ce qui a été improvisé aux deux tables (l'étable, l'ossuaire, le temple sous l'horloge, le serpent, le Codex), la Dévoterie, le carnet d'Eichel et l'horloge du rituel.

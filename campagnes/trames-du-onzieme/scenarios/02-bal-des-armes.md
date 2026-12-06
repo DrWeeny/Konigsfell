@@ -192,7 +192,7 @@ Ces PNJ portent les **quêtes secondaires**. Ne lancez la table que si le rythme
 
 ## Le duc : Hans d'Aragon
 
-Le garde survivant parle d'« un duc », quelqu'un de plus puissant qui a payé. C'est **Hans d'Aragon**, duc déchu en Alamania, frère de Jeanne la Folle, patriarche des Enfants de la Lune. **Il est au bal**, dans l'alcôve des Comtes nains.
+Le garde survivant parle d'« un duc », quelqu'un de plus puissant qui a payé. C'est **Hans d'Aragon**, duc déchu en Alammania, frère de Jeanne la Folle, patriarche des Enfants de la Lune. **Il est au bal**, dans l'alcôve des Comtes nains.
 
 - **Ce qui le ronge :** après la guerre, il a regardé avec jalousie les Comtes et leur pouvoir. Son titre est plus prestigieux que le leur, et pourtant ce sont eux qui ont reçu une cité. Le ressentiment l'a fait sombrer dans la **pure sédition**.
 - **Ce qu'il dit et ce qu'il trafique :** c'est un politicien. **En public**, il réclame « un vrai vote impérial » (il a gardé son droit d'électeur) et se dit simple invité de Girolami, « en villégiature ». **En secret**, il soutient le camp Vauburg tant que cela le sert et **finance le meurtre de l'Empereur**. Après l'attentat, il veut toujours un vote, mais un vote qui lui soit favorable. Le feu grégeois était destiné à l'Empereur ; Monzonite l'a détourné à son profit.

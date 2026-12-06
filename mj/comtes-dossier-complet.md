@@ -18,7 +18,7 @@ Chaque fiche contient 4 axes:
 
 ## 1) Comte Kette — L'Enchaîné
 
-- **Origine :** pupille de l'Empereur, élevé au palais avec Göre ; jeune, c'était un tieffelin (rêve de Göre, Le Sucret épisode 21). Voyageur et **barde** : la guilde du Betrachten se réclame de lui, sans l'avoir jamais connu.
+- **Origine :** pupille de l'Empereur, élevé au palais avec Göre ; jeune, c'était un faune (rêve de Göre, Le Sucret épisode 21). Voyageur et **barde** : la guilde du Betrachten se réclame de lui, sans l'avoir jamais connu.
 - **Rôle public :** héros mort de la Deuxième Croisade, martyr du tsunami. Mort dans l'esprit des gens : son siège de Comte est vacant (voir l'Hydre, `timeline.md`).
 - **Agenda secret :** il a rejoint le Rêve en se sacrifiant et y est devenu Überlieben. Il gagne du temps contre les Erlöser en provoquant des catastrophes qui les nourrissent, et recrute des agents pour « sauver » les gens dans le Rêve. Les Erlöser se nourrissent encore de sa magie (voir `timeline.md`, *Le Rêve — la vérité*). C'est lui, le **Maître des rêves** : il a étendu le Rêve et l'a peuplé de créatures qui l'appellent ainsi.
 - **Levier PJ :** comprendre le lien `Codex Inspirationem` -> contamination -> escalade des crises.

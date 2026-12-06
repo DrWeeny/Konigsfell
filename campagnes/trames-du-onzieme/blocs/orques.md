@@ -74,7 +74,7 @@ L'Empereur arrive avec dix mille hommes et vient annoncer son mariage suélois. 
 - **L'orque dopé** : on le rend plus fort, ou fou, par des drogues ou la magie (le poison enrageant des sarbacanes, une rune, une préparation alchimique).
 - **Qui y a intérêt** :
   - les **rebelles**, pour en finir avec la tyrannie ;
-  - la **noblesse d'Alamania**, pour rompre les derniers liens avec Königsfell ;
+  - la **noblesse d'Alammania**, pour rompre les derniers liens avec Königsfell ;
   - la **Suellie**, pour déstabiliser la conquête du Nouveau Monde et le mariage ;
   - **Akkad**, pour une vengeance qui ne lui rapporte presque rien ;
   - **Hans d'Aragon**, s'il est encore en vie (voir le [Bal des Armes](../scenarios/02-bal-des-armes.md)).

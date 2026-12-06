@@ -132,7 +132,7 @@ def verifier(chemin, rapport):
         if trouves:
             rapport.append((rel, n, "accents", ", ".join(trouves)))
 
-        if not dans_dev:
+        if not dans_dev and bloc != "dev":
             for t in re.finditer(r"(?<![\w-])(?:" + DND + r")(?![\w-])", texte, re.I):
                 genre = "historique" if SOURCE_HISTORIQUE.search(brute) else "contenu"
                 rapport.append((rel, n, f"d&d-{genre}", f"« {t.group(0)} »"))

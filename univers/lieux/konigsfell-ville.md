@@ -204,12 +204,12 @@ Tous les jeudis, d'immenses **bals populaires**, souvent masqués, fêtent **Üb
 
 ### Le jeudi d'argent
 
-Le **premier jeudi du mois**, c'est le **jeudi d'argent**. La coutume veut qu'on sorte **armé d'un pieu** et **paré de bijoux d'argent**. Les pieux étant dangereux dans une foule, la ville tente de les remplacer par de simples bâtons de bois gravés de la **rune en Y d'Überlieben**, l'*Algiz*.
+Le **premier jeudi du mois**, c'est le **jeudi d'argent**. Dans l'Empire, c'est une petite fête qui commémore la mort de **Jeanne la Folle** : on y sort un **miroir d'argent** pour débusquer les vampires. Königsfell en a fait une grande : bals, jeux, et des morts akkadiens qu'on maltraite en public. La coutume veut qu'on sorte **armé d'un pieu** et **paré de bijoux d'argent**. Les pieux étant dangereux dans une foule, la ville tente de les remplacer par de simples bâtons de bois gravés de la **rune en Y d'Überlieben**, l'*Algiz*.
 
 Ce jour-là, des jeux rejouent **la chute des morts-vivants** :
 
 - **Les triomphes** : un mort-vivant est abattu en place publique.
-- **Les pendaisons de morts** : on pend un cadavre, et la foule le bat comme une piñata.
+- **Les pendaisons de morts** : on attache un mort akkadien, et la foule le frappe comme une piñata, à mains nues ou avec ce qui lui tombe sous la main.
 - **La chasse** : des condamnés à mort ont le visage **tatoué d'un crâne**, puis sont lâchés dans la ville pour qu'on les chasse.
 - **Les concours des dévoteries**, où l'on gagne des ailes d'argent.
 

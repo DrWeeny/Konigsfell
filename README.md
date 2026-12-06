@@ -14,7 +14,7 @@
 
 | Section | Description |
 |---|---|
-| [Univers](univers/index.html) | Worldbuilding, timeline, lieux, glossaire, objets & magie |
+| [Univers](univers/index.html) | Worldbuilding, timeline, lieux, pays, guildes, glossaire, contes |
 | [Bestiaire](bestiaire/creatures.md) | Créatures et entités de Königsfell |
 | [Règles](regles/jets-de-des.md) | Jets de dés, systèmes de jeu, création de personnage |
 | [Campagne](campagnes/trames-du-onzieme/pitch.md) | Pitch, scénarios, PNJ, annexes |
@@ -35,10 +35,13 @@ Konigsfell/
 │   ├── index.html
 │   ├── timeline.md
 │   ├── glossaire.md
-│   ├── objets-et-magie.md
+│   ├── empire.md, akkadie.md, primordie.md, chimera.md
+│   ├── suellie.md, royaumes-perdus.md, nouveau-monde.md
+│   ├── guildes.md
 │   ├── lieux/konigsfell-ville.md
 │   └── contes/
 │       ├── journee-en-akkadie.md
+│       ├── journee-en-primordie.md
 │       └── la-cite-du-roi-peausserie.md
 ├── bestiaire/creatures.md
 ├── regles/

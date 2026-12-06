@@ -54,6 +54,7 @@ Campagne JDR *dark urban fantasy* Renaissance, en français, système D10 maison
   `python outils/transcrire.py pistes "<dossier Craig>" -o <sortie>` (une piste par joueur) ou
   `python outils/transcrire.py mix "<fichier>" -o <sortie> --arc purge` (voix mélangées).
   Les noms soufflés à Whisper suivent `dev/sessions/noms.md`. Les sorties restent hors du dépôt.
+- `outils/kit.py` : kit de premier jeu imprimable (livret joueur + feuillet MJ) dans `_build/kit/` (ignoré par git), HTML puis PDF via Chrome headless : `python outils/kit.py [--archetype runiste] [--html]`. Retire `::: dev` partout et `::: mj` du livret joueur ; convertisseur Markdown maison (sous-ensemble), pont en attendant Pandoc.
 - `outils/simuler_combat.py` : Monte-Carlo du round D10 pour calibrer une rencontre (`python outils/simuler_combat.py -n 2000 --pv 8`) ; profils de PJ et rencontres en tête de fichier.
 - L'arborescence de `README.md` est en retard (pas de `blocs/`, ni de `competences.md`, `armurerie.md`…) : se fier à l'arborescence réelle. `bestiaire/creatures.md` est un squelette vide ; le bestiaire réel est `mj/bestiaire.md`.
 
@@ -116,7 +117,10 @@ Quand une décision change : ajouter une entrée datée dans `dev/journal.md`, p
 
 ### Canon tranché (détail et sources : `dev/journal.md`, `mj/timeline.md`)
 
-- **Ewald** : faux dieu du Pape-Dragon (progrès, justice), remplace Abadar. **Erlöser** : parasites stellaires qui mangent l'énergie et le chaos, pas l'eau.
+- **Ewald** : faux dieu du Pape-Dragon (progrès, justice), remplace Abadar. Symboles : la **vouivre** (monture indomptable = pouvoir de la Loi), la **balance**, la **pyramide de lumière** (drapeau, vouivre au sommet), **l'enfant sans visage** (la Loi ne regarde pas qui elle juge) ; l'**argent**, symbole récent ; prière au coucher du soleil. Langue de la noblesse : l'alammanien.
+- **La voie des morts** (Akkadie) : seconde vie libre ; le mort perd son nom, la plupart s'enterrent en attendant la guerre, d'autres réalisent un rêve inachevé ; celui qui se renomme est un **élu**, vénéré comme un seigneur.
+- **Suellie** : liée à l'Empire de longue date, ennemie aujourd'hui, familles nobles apparentées ; le plus fort y fait la loi. Un conseil, présidé par un mage qui change souvent ; polythéiste (panthéon à créer).
+- **L'Est** : pour l'Empire, tout l'Est est barbare ; **Chimera** (« une Chimera »), territoire sans loi ni structures ; vampires dans les montagnes ; jadis, Alammania allait plus à l'est. **Années de Cendre** : dix ans d'exécutions de mages après les faveurs aux Onze. **Jeudis d'argent** : mort de Jeanne la Folle, miroir d'argent contre les vampires. L'élu akkadien : statut religieux (prophète). **Erlöser** : parasites stellaires qui mangent l'énergie et le chaos, pas l'eau.
 - **Origine des peuples** : Elfes + Humains → Primordiaux et Akkadiens ; elfe et demi-elfe d'aujourd'hui, c'est la même chose.
 - **Hahn, Göre, Kette** : pupilles de l'Empereur. **Kette = Überlieben = Maître des rêves**, réfugié dans le **Rêve** créé par **Zeichen** (Comte Présage). Siège de Comte vacant, élection par l'Hydre (jamais joué).
 - **Willensein Sieben** (« Willen ») : fils d'Arhedell, Empereur non élu, populaire ; le camp **Vauburg** fait traîner le vote. Le Serment impérial ne lie que les mages puissants.
@@ -153,6 +157,7 @@ Quand une décision change : ajouter une entrée datée dans `dev/journal.md`, p
 
 - ~~Résumé session par session de la campagne~~ → fait (`dev/sessions/`, local). Scénarios 01 et 02 refondus.
 - ~~Carte des blocs~~ → `campagnes/trames-du-onzieme/blocs.md` (sommaire). Suite : une fiche d'une page par bloc (enjeu, entrées, horloge, connexions).
+- **Pays** : pages joueurs ouvertes dans `univers/` (Primordie, Chimera, Suellie, Nouveau Monde ; Royaumes Perdus vide) ; leurs questions sont en `::: dev`. Akkadie : les élus et les morts assemblés à creuser. Méthode : questions / réponses avec le MJ.
 - Devantures de la planque (12 idées dans `dev/brainstorm-chatgpt.md`) → recalibrer en D10 et rédiger une section « Planque ».
 - ~~Bestiaire~~ → `mj/bestiaire.md`. Suite : vampires, ange d'Ewald, Chimères, Nagas, créatures du pays de la Nuit, la Mousse.
 - Baliser `resolution-et-combat.md` en `::: mj` / `::: dev`, puis script de génération des deux manuels.

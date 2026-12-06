@@ -9,7 +9,16 @@
 - **Alammania (Empire d')** : ancien nom impérial de l'Allemagne dans l'univers ; équivalent du Saint Empire Romain Germanique.
 - **Archäosucher (l'Archéoquête)** : guilde des Archéologues ; pillage, voyages, cartes et informations, sous contrôle du Registre et du Silence. Voir [Les Guildes](guildes.md).
 - **Nabuschreiber** : guilde des Copistes ; tout livre doit être recopié par elle (une taxe) et porter son sceau. Voir [Les Guildes](guildes.md).
-- **Vouivre (la)** : l'emblème de l'Empire, une vouivre d'or rayonnant sur la pyramide d'Ewald ; elle figure sur le drapeau, les pièces et les Officines. Voir [L'Empire](empire.md#le-drapeau).
+- **Vouivre (la)** : la monture la plus difficile à dompter, symbole du **pouvoir de la Loi** ; d'or, au sommet de la pyramide de lumière d'Ewald, sur le drapeau, les pièces et les Officines. Voir [L'Empire](empire.md#les-symboles).
+- **Ewald** : dieu de l'Empire, du progrès, de la civilisation et de la justice. Ses symboles : la pyramide de lumière, la vouivre, la balance, l'enfant sans visage. Voir [L'Empire](empire.md#ewald).
+- **Enfant sans visage (l')** : symbole d'Ewald ; la Loi ne regarde pas qui elle juge.
+- **Témoignage (le)** : pèlerinage au temple de la vampiresse empalée ; le pèlerin donne son sang et reçoit une pièce d'argent.
+- **Willensein Sieben (« Willen »)** : fils d'Arhedell Sixte, Empereur non élu ni couronné, ennemi déclaré de Königsfell. Voir [L'Empire](empire.md#lempereur-et-lélection).
+- **Dyade** : mage sous Serment impérial, dont la vie est liée à celle d'un proche otage. Voir [L'Empire](empire.md#le-serment-impérial).
+- **Smriti** : mage délié de son Serment pour faits d'armes exceptionnels ; le plus haut statut d'un mage.
+- **Arkesis (rituel d')** : rituel secret du Silence par lequel un mage puissant prête le Serment impérial.
+- **Années de Cendre (les)** : les dix ans d'exécutions de mages qui suivirent les faveurs accordées aux Onze.
+- **Jeanne la Folle** : sa mort est commémorée par les jeudis d'argent, où l'on cherche les vampires au miroir d'argent.
 - **Tastesperren** : le visa, sans lequel on ne voyage pas dans l'Empire ni n'entre à Königsfell.
 - **Officine (Auberge de la Vouivre)** : auberge sous drapeau impérial où les étrangers font viser leurs papiers et reçoivent leur itinéraire dans l'Empire. Voir [L'Empire](empire.md).
 - **Augenzeugin** : guide qu'un étranger embauche pour voyager dans l'Empire sans écart ; elle veille sur sa conduite.
@@ -46,13 +55,26 @@
 ## Termes Akkadiens
 
 - **Waldu** : un Akkadien vivant. La naissance est la « première naissance ».
-- **Shanu** : un mort relevé après l'Incorporation — la « seconde naissance ». Un Shanu est libre : on ne l'appelle plus par son nom de vivant, sauf s'il en partage un nouveau.
+- **Shanu** : un mort relevé après l'Incorporation — la « seconde naissance ». Un Shanu est libre et perd son nom de vivant ; celui qui se choisit un nouveau nom et le partage est un **élu** : la vie l'a désigné, on le vénère comme un seigneur et on l'écoute comme un prophète.
+- **Voie des morts (la)** : l'après-mort akkadien, une seconde vie différente pour chacun : attendre la guerre sous terre, réaliser un rêve inachevé, se renommer. Voir [Les Pays d'Akkad](akkadie.md#la-voie-des-morts).
 - **Incorporation (l')** : le réveil du défunt en Shanu, quelques heures après la mort. Le Waldu mourant reçoit une arme sur son lit de mort.
 - **Belshanu** : Shanu appelé par le Roi de la Nuit pour commander son armée. Les autres morts se lèvent pour l'escorter ; son nouveau nom est chanté dans les temples.
 - **Onguent mortuaire** : préparation magique des prêtresses qui préserve le corps avant l'Incorporation.
 - **Malédictions de la Nuit** : bénédictions ou malédictions que les créatures de la nuit d'Akkad laissent à ceux qu'elles croisent, souvent avec un signe extérieur. Voir [Les Pays d'Akkad](akkadie.md).
 - **Mortivières** : rizières de l'Est aménagées sur des fosses communes akkadiennes, au milieu des champs de tabac ; on y cultive les drogues de la mémoire (Fragriment, Transfumance, Transmotabac). Voir [Objets magiques](../regles/objets-magiques.md#substances-de-la-cité).
 - **Yakhtchal** : tour conique où l'on conserve la glace — pour les provisions et pour les Shanu.
+
+---
+
+## Termes des autres pays
+
+- **Primordiaux** : elfes de [Primordie](primordie.md), bénis par les dragons pour vivre sans fin ; à ne pas confondre avec les elfes et demi-elfes de Königsfell.
+- **Sólormr** : cité primordiale des cimes, faite de granit et de bois persuadés de prendre forme ; on y garde le dragon d'or **Gullormr**.
+- **Chemins Francs** : les grandes routes de Primordie réservées aux voyageurs étrangers.
+- **Norois** : langue des serfs humains de Primordie. Le **garde-glèbe** veille à ce qu'ils ne dérangent pas leurs seigneurs.
+- **Hárgreinamót** : rite primordial qui fait pousser un arbre de lumière où l'âme d'un mort se greffe pour toujours ; le mot « funérailles » n'existe pas en Primordie.
+- **Chimera (une)** : quelqu'un de [Chimera](chimera.md), le grand territoire sans loi de l'Est ; *un Chimère* se dit aussi, mais c'est moins respectueux. Un *maître transmogriffe* change de forme et a touché trois fois le cœur de la forêt.
+- **Hommes-lézards** : maîtres du [Nouveau Monde](nouveau-monde.md) ; ils sentent la chaleur des vivants.
 
 ---
 

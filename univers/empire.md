@@ -2,15 +2,84 @@
 
 *Ce que les voyageurs de Königsfell doivent savoir de l'Empire. Pour son histoire, voir la [Chronologie](timeline.md).*
 
-> Page en cours : on y rassemble les notes de lore données aux joueurs.
+---
+
+## Le pays
+
+L'**Empire d'Alammania** est jeune, riche et sûr de lui. Il s'étend du sud-ouest jusqu'au lointain Est : des hivers doux et des étés brûlants d'un côté, la neige de l'autre. Autour de la capitale, des collines sinistres et des brumes lugubres ; dans les cités, une architecture large et un peu gothique.
+
+- **Les gens.** Surtout des humains, beaucoup de nains et de demi-elfes, peu de gnomes et d'elfes. On parle le **commun** ; la noblesse parle **l'alammanien**, la langue de la cour et des titres.
+- **Le commerce.** L'Empire exporte des armes, des objets magiques et toutes sortes de produits alchimiques. Toute marchandise se déclare et se taxe ; tout objet magique se certifie.
+- **L'ordre.** La population vit sous une grande rigidité. L'inquisition est puissante, la propagande peu subtile, et l'on enferme vite sur un prétexte.
+- **Königsfell.** Pour l'Empire, la cité est une province rebelle. Un **embargo** pèse sur elle, au prétexte que des Akkadiens pourraient la traverser pour espionner ; et la paix avec l'Akkadie n'a jamais été signée.
 
 ---
 
-## Le drapeau
+## Ewald
+
+L'Empire est une **théocratie**. Son dieu, **Ewald**, est celui du **progrès**, de la **civilisation** et de la **justice**. Il s'est révélé par des visions, et un prophète a uni ses fidèles. Son Église est dirigée par le **Pape**, que personne ne voit : il ne sort que pour **couronner l'Empereur**, et parle par la bouche de ses sept Apôtres.
+
+**Ce que dit la doctrine.** *Chercher à outrepasser la mort est un blasphème.* La nécromancie est le premier des crimes, les morts qui marchent se détruisent à vue, et la **magie de soin** est interdite, puisqu'elle repousse la mort. Les autres religions sont rares, et mal accueillies.
+
+**La prière du soir.** Au coucher du soleil, tout l'Empire prie. Les cloches sonnent, les ateliers s'arrêtent, et celui qu'on surprend à ne pas prier se fait remarquer.
+
+### Les symboles
 
 ![Le drapeau de l'Empire](images/drapeau-empire.jpg)
 
-Le drapeau de l'Empire montre une **vouivre d'or** qui **rayonne** au sommet d'une **pyramide blanche**, sur un soleil de rayons violets et or. La vouivre est l'Empire ; la **pyramide**, c'est la religion d'**Ewald**, sur laquelle il se dresse. On la retrouve partout : sur les pièces (queue de bronze, aile d'argent, dent d'or), au-dessus des Officines, que le peuple appelle Auberges de la Vouivre, et dans la *pyramide-clef* que portent les théurges du Silence.
+- **La pyramide de lumière.** Le drapeau de l'Empire montre une **pyramide blanche d'où jaillissent des rayons** violets et or : la lumière d'Ewald, qui éclaire et qui révèle. Les théurges du Silence en portent la réduction, la *pyramide-clef*, et leur sort le plus redouté s'appelle *Lumière d'Ewald* : il dissipe les illusions et les visages d'emprunt.
+- **La vouivre.** Au sommet de la pyramide se tient une **vouivre d'or**. C'est la monture la plus difficile à dompter qui soit, et c'est pour cela qu'elle est **le pouvoir de la Loi** : une force qu'on ne possède pas, qu'on chevauche, et qui désarçonne qui la monte mal. On la retrouve sur les pièces (queue de bronze, aile d'argent, dent d'or) et au-dessus des Officines, que le peuple appelle **Auberges de la Vouivre**.
+- **La balance.** La justice d'Ewald pèse. Elle orne les tribunaux, à commencer par le **Palais de Justice d'Ewald** de Königsfell, les sceaux des juges et les serments. Les reliques les plus saintes reprennent l'image d'un cœur pesé contre une plume.
+- **L'enfant sans visage.** On le voit sculpté aux portes des temples et peint dans les chapelles : un enfant, et à la place du visage, rien. Les prêtres d'Ewald enseignent que **la Loi ne regarde pas qui elle juge**.
+- **L'argent.** C'est le plus récent des symboles, et il a pris une grande place dans la religion : la pièce d'argent du Témoignage (ci-dessous), la poussière d'argent dont les Apôtres bénissent ceux qu'ils reçoivent, le **miroir d'argent** où l'on cherche les vampires. Les **jeudis d'argent**, petites fêtes qui commémorent la mort de **Jeanne la Folle**, en sont l'occasion : on y sort son miroir. À Königsfell, la fête a pris des proportions que l'Empire n'avait pas prévues (voir [La Cité](lieux/konigsfell-ville.md#le-jeudi-dargent)).
+
+### Le Témoignage
+
+Dans un temple dont aucun sort ne franchit les runes, une femme de la famille impériale est **empalée**, et ne meurt pas. Elle est devenue **vampire** pour sauver son fils mourant, et l'Église a fait d'elle le symbole de la malédiction qui frappe ceux qui refusent la mort. Les pèlerins s'entaillent la main pour la nourrir : c'est leur sang qui la garde en vie. Chacun reçoit en échange une **pièce d'argent**, le *témoignage*, et peut tresser une mèche de ses cheveux, qui n'ont jamais cessé de pousser.
+
+---
+
+## L'Empereur et l'élection
+
+**L'Empereur Arhedell Sixte**, celui de la Croisade, a **abdiqué**. Il est toujours vivant. Il a confié le trône à son fils le temps que les **Princes Électeurs** désignent son successeur.
+
+**Willensein Sieben**, « Willen » pour les intimes, est donc **Empereur sans avoir été élu**. Demi-elfe, **populaire**, il serait sans doute choisi si le vote avait lieu. Mais le Pape ne l'a pas couronné, et le vote n'a pas lieu. Il est l'ennemi déclaré de Königsfell : c'est lui qui tient le blocus, et il voit d'un mauvais œil des Comtes qui gardent leur liberté, leurs mines et leurs cités du Nouveau Monde.
+
+**Le camp Vauburg**, derrière **Rodolphe Vauburg**, d'une autre dynastie, a moins d'appuis : il gagne du temps, fait repousser le vote, et attend que l'attente rende Willensein illégitime. **Hans d'Aragon**, « le duc », réclame haut et fort un vrai vote.
+
+L'Empereur est attendu à Königsfell pour le **Jubilé**.
+
+---
+
+## Le Serment impérial
+
+**Pas de magie sans permis.** On l'obtient d'une guilde, d'une école, d'un ordre ou d'un maître reconnu. Un pratiquant pris sans permis est jugé sur-le-champ par un conseil du Silence, qui mesure sa puissance : selon le cas, il entre dans l'Ordre, prête le Serment, ou meurt, s'il a usé de sa magie pour un crime.
+
+**Le Serment.** Les **mages puissants**, eux, doivent prêter le **Serment d'allégeance** à l'Empereur, au cours du **rituel d'Arkesis**, que le Silence officie et garde secret.
+- **La Dyade.** Le mage sous Serment est lié à un proche, qui lui sert d'**otage** : leurs vies sont nouées, et si le mage devient dangereux, l'Empire peut l'atteindre à travers l'autre.
+- **Le Smriti.** Le mage reconnu pour des faits d'armes exceptionnels au service de l'Empire est délié : on lui rend son otage. C'est le statut le plus prestigieux qu'un mage puisse espérer.
+
+**Sur la tête de l'Empereur.** De là vient la coutume : *« Je le jure sur la tête de l'Empereur »* est une garantie absolue. Le parjure se plaide devant les tribunaux.
+
+**La noblesse et la magie.** Un noble qui pratique la magie perd son titre et ne peut être électeur ; avoir un mage dans la famille, c'est un peu comme avoir un fils dans les ordres. Et aucun sort ne se lance sur un noble sans son **accord écrit**, même pour le soigner.
+
+**Les Années de Cendre.** Quand on apprit les faveurs accordées aux Onze, leur longévité et leurs pouvoirs, les mages de l'Empire murmurèrent. Pour calmer l'opinion, l'Empire fit exécuter des mages comme jamais : dix ans de bûchers, qu'on appelle les **Années de Cendre**. C'est depuis ce temps qu'un mage ne peut pas être noble.
+
+> *Ce que vaut un serment prêté sur la tête d'un Empereur que le Pape n'a pas couronné, personne n'ose le demander à voix haute.*
+
+::: mj
+**Ce qui est vrai** (`mj/timeline.md`) : Ewald est la fausse religion du **Pape-Dragon**, un dragon parjure qui a rompu le Pacte ; le Témoignage est sa propagande, et il a lui-même poussé la vampiresse à sa transformation. Le Serment repose en partie sur la **perception** de celui qui jure : qui ne tient pas Willensein pour le véritable Empereur peut agir contre lui sans se parjurer (le Comte Auge). Hans d'Aragon, qui réclame un vote, finance en secret le meurtre de l'Empereur.
+:::
+
+::: dev
+**À valider par le MJ (2026-12-06).**
+- **L'enfant sans visage** : sens validé par le MJ (« la Loi ne regarde pas qui elle juge »), sans lien avec la vampiresse. Où on le voit (portes des temples, chapelles) : proposé.
+- **L'argent**, symbole récent (MJ) : ce qu'il signifie exactement, et ce que « porter de l'argent pour montrer sa foi » implique (proposé), à préciser. Un écho au *jeudi d'argent* de Königsfell ?
+- **La balance et la plume** : reprise du *Pondérant* (`regles/objets-magiques.md`), l'artefact d'Ewald qui pèse le cœur contre une plume.
+- **L'alammanien** : validé (MJ).
+- **La prière du soir** : reprise des anciennes notes, validée (MJ) ; les cloches et l'arrêt des ateliers sont proposés.
+- **Écartés** : l'ordre du **Tumulus**. Les dix ans d'exécutions de mages s'appellent les **Années de Cendre** (MJ, 2026-12-07 ; « Suppliciés de la Sati » écarté). « C'est depuis ce temps qu'un mage ne peut pas être noble » : lien proposé. **Jeanne la Folle**, sœur de Hans d'Aragon : qui était-elle, et comment est-elle morte ? L'interdiction de l'esclavage reste à discuter (le Marché écarlate).
+:::
 
 ---
 

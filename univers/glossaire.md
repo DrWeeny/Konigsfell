@@ -11,7 +11,9 @@
 - **Nabuschreiber** : guilde des Copistes ; tout livre doit être recopié par elle (une taxe) et porter son sceau. Voir [Les Guildes](guildes.md).
 - **Vouivre (la)** : la monture la plus difficile à dompter, symbole du **pouvoir de la Loi** ; d'or, au sommet de la pyramide de lumière d'Ewald, sur le drapeau, les pièces et les Officines. Voir [L'Empire](empire.md#les-symboles).
 - **Ewald** : dieu de l'Empire, du progrès, de la civilisation et de la justice. Ses symboles : la pyramide de lumière, la vouivre, la balance, l'enfant sans visage. Voir [L'Empire](empire.md#ewald).
-- **Enfant sans visage (l')** : symbole d'Ewald ; la Loi ne regarde pas qui elle juge.
+- **Enfant sans visage (l')** : symbole d'Ewald ; la forme statuaire du Pape, Ewald incarné en enfant androgyne ; la Loi ne regarde pas qui elle juge.
+- **Codes (les)** : l'Écriture d'Ewald, des lois qu'on lit comme un texte saint ; un verset se cite à l'article et à l'alinéa (« Code civil, art. 35-4, alinéa 23, selon saint Gustave »). Voir [L'Empire](empire.md#lécriture--les-codes-et-les-saints).
+- **Saints d'Ewald** : ceux qui ont rétabli l'ordre ou fait progresser la civilisation ; saint Gustave (le Code civil), sainte Irmtraud des Bancs (l'école), saint Lothar au Pieu (le premier vampire), saint Eckhart le Noueur (la Dyade), saint Hartmut (le juge que protégea la première pyramide).
 - **Témoignage (le)** : pèlerinage au temple de la vampiresse empalée ; le pèlerin donne son sang et reçoit une pièce d'argent.
 - **Willensein Sieben (« Willen »)** : fils d'Arhedell Sixte, Empereur non élu ni couronné, ennemi déclaré de Königsfell. Voir [L'Empire](empire.md#lempereur-et-lélection).
 - **Dyade** : mage sous Serment impérial, dont la vie est liée à celle d'un proche otage. Voir [L'Empire](empire.md#le-serment-impérial).
@@ -74,6 +76,9 @@
 - **Norois** : langue des serfs humains de Primordie. Le **garde-glèbe** veille à ce qu'ils ne dérangent pas leurs seigneurs.
 - **Hárgreinamót** : rite primordial qui fait pousser un arbre de lumière où l'âme d'un mort se greffe pour toujours ; le mot « funérailles » n'existe pas en Primordie.
 - **Chimera (une)** : quelqu'un de [Chimera](chimera.md), le grand territoire sans loi de l'Est ; *un Chimère* se dit aussi, mais c'est moins respectueux. Un *maître transmogriffe* change de forme et a touché trois fois le cœur de la forêt.
+- **Alderant le Faiseur** et **Sorne la Tisseuse** : la maîtrise et le destin, couple divin qui se querelle avec amour à travers les hommes ; l'Empire les maudit, la [Suellie](suellie.md) les prie toujours ; Ewald, dit l'Écriture, les a chassés avec la première pyramide.
+- **Le compte** : en Suellie, le score de la partie qu'Alderant et Sorne jouent avec les hommes ; « Alderant te doit bien ça » après un exploit, « Sorne a marqué » après un coup de chance.
+- **Sornettes** : en Suellie, « ne me dis pas de sornettes » veut aussi dire « ne manipule pas le destin ».
 - **Hommes-lézards** : maîtres du [Nouveau Monde](nouveau-monde.md) ; ils sentent la chaleur des vivants.
 
 ---

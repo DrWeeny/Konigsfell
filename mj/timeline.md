@@ -119,7 +119,7 @@ Un dragon **PARJURE** qui a rompu le Pacte. A vécu longtemps parmi les Hauts El
 **Le Grand Mensonge en 4 phases :**
 
 **Phase 1 — Les Visions :**
-Depuis ses siestes, envoie de fausses visions prophétiques aux humains. Se fait passer pour un dieu du progrès, de la civilisation et de la justice : **Ewald**. Construit une religion autour de sa propre gloire déguisée. Un prophète charismatique émerge — sincèrement convaincu — et unifie les croyants.
+Depuis ses siestes, envoie de fausses visions prophétiques aux humains. Se fait passer pour un dieu du progrès, de la civilisation et de la justice : **Ewald**. Construit une religion autour de sa propre gloire déguisée. Pas de prophète (MJ, 2026-12-18) : Ewald « s'incarne » en un **jeune enfant androgyne**, qui est le Pape. C'est la forme humaine du dragon, et elle ne vieillit pas.
 
 **Phase 2 — La Fausse Mort :**
 Feint sa mort comme dragon. S'envole vers le Pays d'Akkadie pour "accomplir le Pacte". S'arrête en chemin. Lève une armée en secret.

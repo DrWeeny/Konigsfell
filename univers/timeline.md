@@ -36,7 +36,7 @@ Les **Iggigi** — Princes et Princesses de la Nuit — y étaient réputés pou
 
 ## La Fondation de l'Empire d'Alammania
 
-Des visions prophétiques guidèrent des hommes vers la foi en un dieu du progrès, de la civilisation et de la justice : **Ewald**. Un prophète charismatique unifia ces croyants en une théocratie puissante : l'**Empire d'Alammania**, que gouverne un Empereur élu et que bénit un Pape (voir [L'Empire](empire.md)).
+Des visions prophétiques guidèrent des hommes vers la foi en un dieu du progrès, de la civilisation et de la justice : **Ewald**. Puis Ewald s'incarna sous la forme d'un jeune enfant androgyne, le **Pape**, et ses fidèles bâtirent autour de lui une théocratie puissante : l'**Empire d'Alammania**, que gouverne un Empereur élu et que bénit un Pape (voir [L'Empire](empire.md)).
 
 L'Empire porta avec lui une doctrine claire : chercher à outrepasser la mort est un blasphème. La nécromancie fut interdite. Une inquisition — **le Silence** — fut créée pour faire respecter ce dogme, contrôler la pratique de la magie et traquer les hérétiques.
 

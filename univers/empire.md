@@ -17,7 +17,7 @@ L'**Empire d'Alammania** est jeune, riche et sûr de lui. Il s'étend du sud-oue
 
 ## Ewald
 
-L'Empire est une **théocratie**. Son dieu, **Ewald**, est celui du **progrès**, de la **civilisation** et de la **justice**. Il s'est révélé par des visions, et un prophète a uni ses fidèles. Son Église est dirigée par le **Pape**, que personne ne voit : il ne sort que pour **couronner l'Empereur**, et parle par la bouche de ses sept Apôtres.
+L'Empire est une **théocratie**. Son dieu, **Ewald**, est celui du **progrès**, de la **civilisation** et de la **justice**. Il s'est révélé par des visions, puis il s'est **incarné** : la civilisation et l'ordre ont pris la forme d'un **jeune enfant androgyne**, et cet enfant est le **Pape**. Ewald n'a pas eu besoin de prophète. Le Pape, personne ne le voit : il ne sort que pour **couronner l'Empereur**, et parle par la bouche de ses sept Apôtres. Ceux qui l'ont vu à un couronnement disent qu'il n'a pas changé depuis le précédent.
 
 **Ce que dit la doctrine.** *Chercher à outrepasser la mort est un blasphème.* La nécromancie est le premier des crimes, les morts qui marchent se détruisent à vue, et la **magie de soin** est interdite, puisqu'elle repousse la mort. Les autres religions sont rares, et mal accueillies.
 
@@ -27,11 +27,34 @@ L'Empire est une **théocratie**. Son dieu, **Ewald**, est celui du **progrès**
 
 ![Le drapeau de l'Empire](images/drapeau-empire.jpg)
 
-- **La pyramide de lumière.** Le drapeau de l'Empire montre une **pyramide blanche d'où jaillissent des rayons** violets et or : la lumière d'Ewald, qui éclaire et qui révèle. Les théurges du Silence en portent la réduction, la *pyramide-clef*, et leur sort le plus redouté s'appelle *Lumière d'Ewald* : il dissipe les illusions et les visages d'emprunt.
+- **La pyramide de lumière.** Le drapeau de l'Empire montre une **pyramide blanche d'où jaillissent des rayons** violets et or : la lumière d'Ewald, qui éclaire et qui révèle. Les théurges du Silence en portent la réduction, la *pyramide-clef*, et leur sort le plus redouté s'appelle *Lumière d'Ewald* : il dissipe les illusions et les visages d'emprunt. La première pyramide fut un temple, élevé contre deux dieux (voir [les maudits](#lécriture--les-codes-et-les-saints)).
 - **La vouivre.** Au sommet de la pyramide se tient une **vouivre d'or**. C'est la monture la plus difficile à dompter qui soit, et c'est pour cela qu'elle est **le pouvoir de la Loi** : une force qu'on ne possède pas, qu'on chevauche, et qui désarçonne qui la monte mal. On la retrouve sur les pièces (queue de bronze, aile d'argent, dent d'or) et au-dessus des Officines, que le peuple appelle **Auberges de la Vouivre**.
 - **La balance.** La justice d'Ewald pèse. Elle orne les tribunaux, à commencer par le **Palais de Justice d'Ewald** de Königsfell, les sceaux des juges et les serments. Les reliques les plus saintes reprennent l'image d'un cœur pesé contre une plume.
-- **L'enfant sans visage.** On le voit sculpté aux portes des temples et peint dans les chapelles : un enfant, et à la place du visage, rien. Les prêtres d'Ewald enseignent que **la Loi ne regarde pas qui elle juge**.
+- **L'enfant sans visage.** On le voit sculpté aux portes des temples et peint dans les chapelles : un enfant, et à la place du visage, rien. C'est **Ewald incarné, le Pape lui-même**, dans sa forme statuaire. Les prêtres enseignent que **la Loi ne regarde pas qui elle juge** ; les fidèles remarquent surtout qu'on ne leur a jamais montré qui les juge.
 - **L'argent.** C'est le plus récent des symboles, et il a pris une grande place dans la religion : la pièce d'argent du Témoignage (ci-dessous), la poussière d'argent dont les Apôtres bénissent ceux qu'ils reçoivent, le **miroir d'argent** où l'on cherche les vampires. Les **jeudis d'argent**, petites fêtes qui commémorent la mort de **Jeanne la Folle**, en sont l'occasion : on y sort son miroir. À Königsfell, la fête a pris des proportions que l'Empire n'avait pas prévues (voir [La Cité](lieux/konigsfell-ville.md#le-jeudi-dargent)).
+
+### L'Écriture : les Codes et les saints
+
+L'Écriture d'Ewald n'a rien d'un poème : ce sont des **lois**. Les **Codes** d'Ewald, le Code civil en tête, se lisent au temple comme un texte saint, et un verset se cite à l'alinéa près.
+
+> *« Nul ne pourra se prévaloir de ce qu'il n'a pas lu. »* — Code civil, art. 35-4, alinéa 23, selon saint Gustave.
+
+Les familles pieuses récitent un article à la prière du soir, et les enfants apprennent leurs alinéas par cœur. Un bon prêtre cite l'article ; un grand prêtre cite aussi la jurisprudence.
+
+**Les saints.** Ewald canonise ceux qui ont **rétabli l'ordre** ou **fait progresser la civilisation** : des juges, des érudits, des rois.
+
+| Saint | Ce que l'Empire lui doit |
+|---|---|
+| **Saint Gustave** | le **Code civil**, qu'il a compilé ; on cite ses articles comme des versets |
+| **Sainte Irmtraud des Bancs** | **l'école** : la première, elle a assis des enfants en rang pour leur apprendre à lire la Loi |
+| **Saint Lothar au Pieu** | il a tué **le premier vampire** ; patron des chasseurs de vampires |
+| **Saint Eckhart le Noueur** | le roi qui a mis à genoux **les mages de l'esprit** en inventant la **Dyade** (voir [le Serment impérial](#le-serment-impérial)) |
+
+**Les maudits.** L'Écriture garde aussi ses condamnés : **un pour chaque peuple que l'Empire a assimilé**. Leurs histoires se lisent comme des arrêts, avec le crime, le jugement et la peine. Celui des nains, **Gour Kentañ**, est condamné pour fratricide : la terre ne lui donnera plus rien (voir [Les nains](nains.md#le-premier-roc)). Chaque peuple de l'Empire connaît le sien, et l'entend lire au temple.
+
+**Les maudits des humains** sont des dieux : **Alderant le Faiseur**, la maîtrise, et **Sorne la Tisseuse**, le destin. Le couple s'amusait des hommes. Il les faisait combattre les uns contre les autres, pour voir qui triompherait, de la main qui fait ou du fil qui décide. L'Écriture raconte qu'un jour, ils jetèrent dans leur jeu **saint Hartmut**, un juge qui refusait de se battre et voulait juger. Ewald le protégea : il éleva autour de lui le premier temple, une **pyramide**, dont la stabilité parfaite repoussa le couple, qui n'a de prise que sur ce qui vacille. Alderant et Sorne quittèrent l'Empire. C'est pourquoi les temples d'Ewald sont des pyramides, et pourquoi la pyramide est sur le drapeau.
+
+Ils n'ont pas quitté le monde : la [Suellie](suellie.md) les prie toujours. Et le **duel judiciaire**, que l'Empire n'a jamais réussi à abolir, ressemble beaucoup à ce qui reste de leur jeu ; les prêtres préfèrent ne pas le faire remarquer.
 
 ### Le Témoignage
 
@@ -68,10 +91,14 @@ L'Empereur est attendu à Königsfell pour le **Jubilé**.
 > *Ce que vaut un serment prêté sur la tête d'un Empereur que le Pape n'a pas couronné, personne n'ose le demander à voix haute.*
 
 ::: mj
-**Ce qui est vrai** (`mj/timeline.md`) : Ewald est la fausse religion du **Pape-Dragon**, un dragon parjure qui a rompu le Pacte ; le Témoignage est sa propagande, et il a lui-même poussé la vampiresse à sa transformation. Le Serment repose en partie sur la **perception** de celui qui jure : qui ne tient pas Willensein pour le véritable Empereur peut agir contre lui sans se parjurer (le Comte Auge). Hans d'Aragon, qui réclame un vote, finance en secret le meurtre de l'Empereur.
+**Ce qui est vrai** (`mj/timeline.md`) : Ewald est la fausse religion du **Pape-Dragon**, un dragon parjure qui a rompu le Pacte ; **l'enfant androgyne est la forme qu'il prend devant les hommes**, ce qui explique qu'il ne vieillisse pas. Le Témoignage est sa propagande, et il a lui-même poussé la vampiresse à sa transformation. L'histoire d'**Alderant et Sorne** est une fable du dragon : il lui fallait chasser des dieux plus anciens que lui et donner une origine sacrée à sa pyramide. Que le couple existe, ou ait jamais existé, chaque MJ en décide. Piste : **saint Lothar au Pieu** couvre le crime du dragon, qui a tué les vampires émissaires des Piliers ; le saint a peut-être existé, sa victoire non. Le Serment repose en partie sur la **perception** de celui qui jure : qui ne tient pas Willensein pour le véritable Empereur peut agir contre lui sans se parjurer (le Comte Auge). Hans d'Aragon, qui réclame un vote, finance en secret le meurtre de l'Empereur.
 :::
 
 ::: dev
+**Tranché par le MJ (2026-12-18).** L'enfant sans visage est le Pape, l'enfant androgyne, dans sa forme statuaire. Pas de prophète : Ewald s'est incarné en un jeune enfant androgyne, qui est le Pape. Les saints rétablissent l'ordre ou font progresser la civilisation (juges, érudits ; l'inventeur de l'école, le tueur du premier vampire, le roi de la Dyade) ; les versets sont des articles de loi (« art. 35-4, alinéa 23 du Code civil, par saint Gustave »). Les maudits des humains sont un couple divin inspiré du Dagda et de la Morrigan, **Alderant le Faiseur** (la maîtrise) et **Sorne la Tisseuse** (le destin), qui se querellent avec amour en faisant s'affronter leurs deux principes chez les hommes, encore vénérés en Suellie ; le Pape-Dragon raconte qu'il est intervenu pour protéger un saint et a élevé un temple en pyramide, d'une stabilité géométrique qui les a chassés de l'Empire.
+
+**Proposé (2026-12-18), à valider.** Le nom de **saint Hartmut** ; le duel judiciaire, survivance de leur jeu ; les noms d'Irmtraud, Lothar et Eckhart ; le Pape qui ne vieillit pas ; les maudits lus comme des arrêts ; la liste des autres Codes (Code des mages ? Code des écoles ?) .
+
 **À valider par le MJ (2026-12-06).**
 - **L'enfant sans visage** : sens validé par le MJ (« la Loi ne regarde pas qui elle juge »), sans lien avec la vampiresse. Où on le voit (portes des temples, chapelles) : proposé.
 - **L'argent**, symbole récent (MJ) : ce qu'il signifie exactement, et ce que « porter de l'argent pour montrer sa foi » implique (proposé), à préciser. Un écho au *jeudi d'argent* de Königsfell ?

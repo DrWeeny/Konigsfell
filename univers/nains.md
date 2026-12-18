@@ -85,6 +85,8 @@ Des compétences mineures s'y gagnent en jouant : *Je lis la roche avant de creu
 
 **Laissé ouvert exprès.** La vérité du cycle : au choix de chaque MJ.
 
+**Conte à écrire (MJ, 2026-12-18).** *Journée en Abîme*, ou *Le bruit des cailloux* : une journée dans les profondeurs, sur le modèle des contes de Primordie et d'Akkadie, dont la mise en page **figure le bruit des cailloux** par la typographie et de petites illustrations dans le texte, comme *La Horde du Contrevent* figure le vent.
+
 **À trancher.** Les autres maudits de l'Écriture d'Ewald, un par peuple assimilé à l'Empire (humains ? demi-elfes, gnomes, Akkadiens de l'Empire ?) : c'est aussi l'occasion d'écrire la religion officielle ; l'ascendance des nains, qui n'entrent pas dans le schéma Elfes + Humains (on sait seulement qu'ils vivent sous terre depuis l'origine des âges) ; un nain mort revient-il dans sa famille ou n'importe où ; les prêtres qui retirent les faibles : une pratique répandue, ou le fait de quelques zélés ; un nom (nain, breton) pour ceux qu'on a empêchés de fermer les yeux. La marque des survivants est écartée : c'est le nain recueilli par Ewald qui se reconnaît.
 :::
 

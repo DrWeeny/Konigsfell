@@ -13,6 +13,8 @@
 - **Ewald** : dieu de l'Empire, du progrès, de la civilisation et de la justice. Ses symboles : la pyramide de lumière, la vouivre, la balance, l'enfant sans visage. Voir [L'Empire](empire.md#ewald).
 - **Enfant sans visage (l')** : symbole d'Ewald ; la forme statuaire du Pape, Ewald incarné en enfant androgyne ; la Loi ne regarde pas qui elle juge.
 - **Codes (les)** : l'Écriture d'Ewald, des lois qu'on lit comme un texte saint ; un verset se cite à l'article et à l'alinéa (« Code civil, art. 35-4, alinéa 23, selon saint Gustave »). Voir [L'Empire](empire.md#lécriture--les-codes-et-les-saints).
+- **Titans elfes** : les cinq dieux des elfes et des demi-elfes, l'Arbre, le Soleil, la Lune, le Volcan et la Tempête ; sans nom ni visage en Primordie, nommés et racontés par les demi-elfes.
+- **Maudite (la)** : l'humaine qui s'unit à la Lune, titan elfe, pour avoir de beaux enfants à longue vie ; ancêtre des demi-elfes, condamnée par l'Écriture pour avoir voulu prolonger la vie, et peinte en démon de la cupidité et du nombrilisme.
 - **Saints d'Ewald** : ceux qui ont rétabli l'ordre ou fait progresser la civilisation ; saint Gustave (le Code civil), sainte Irmtraud des Bancs (l'école), saint Lothar au Pieu (le premier vampire), saint Eckhart le Noueur (la Dyade), saint Hartmut (le juge que protégea la première pyramide).
 - **Témoignage (le)** : pèlerinage au temple de la vampiresse empalée ; le pèlerin donne son sang et reçoit une pièce d'argent.
 - **Willensein Sieben (« Willen »)** : fils d'Arhedell Sixte, Empereur non élu ni couronné, ennemi déclaré de Königsfell. Voir [L'Empire](empire.md#lempereur-et-lélection).
@@ -50,7 +52,7 @@
 - **Windrufer** : auxiliaires magiques de Die Rostra, spécialisés dans la création de vent et l'assistance aux manœuvres navales.
 - **Taufbecken** : bassins runiques de communication et de transit aquatique entre quartiers.
 - **Überlieben** : culte central de la cité ; omniprésent dans les rites publics et de nombreux lieux de passage.
-- **Gaïa** : l'unité du vivant, un tout, la vie qui avance. On ne la connaît que par les **arbres uniques** (l'arbre de métal, le Mortarbre…). Certains y voient un dieu, d'autres une force immatérielle ; les récits la citent quand on découvre un tel arbre.
+- **Gaïa** : l'unité du vivant, un tout, la vie qui avance. On ne la connaît que par les **arbres uniques** (l'arbre de métal, le Mortarbre…). Certains y voient un dieu, d'autres une force immatérielle ; les récits la citent quand on découvre un tel arbre. En Primordie, beaucoup croient en ce tout sans pouvoir le concevoir ni le nommer.
 
 ---
 

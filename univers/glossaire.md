@@ -78,6 +78,19 @@
 
 ---
 
+## Termes nains
+
+- **Séparation (la)** : les premiers jours d'une portée naine, qui se partage en **roc** (les enfants qui tiennent) et en **terre** (les plus faibles). Voir [Les nains](nains.md).
+- **Retourner en terre** : se dit d'un nouveau-né nain qui ferme les yeux et ne les rouvre pas, et de tout nain qui meurt ; les nains croient que la terre les garde et qu'ils reviennent dans une autre portée.
+- **Promenlag** : « promenade-mare » en nain ; chaussée de pierre posée à fleur d'eau entre canaux et mares, trouvaille des mineurs du Gouffre, entretenue par l'Unterhalt. Voir [Les nains](nains.md#la-langue-et-les-promenlags).
+- **Nain (le)** : la vieille langue des profondeurs ; ses mots se soudent volontiers à ceux de l'alammanien.
+- **Frères de roc** : deux enfants d'une même portée qui ont survécu tous les deux ; rares, et rivaux à vie.
+- **Ar Roc'h Gentañ** ou **Ar Roc'h** : « la Première Roche », la foi des nains, hérésie pour l'Église ; sa règle : *si Ewald l'a maudit, c'est qu'il avait raison.*
+- **Pierre du nom** : pierre lissée, gravée du nom du mort, posée à côté d'un nain défunt ; pour les plus grands, une boule de cristal polie par tout un peuple. D'où la superstition : un nain ne brise jamais une pierre trop lisse.
+- **Gour Kentañ** ou **Premier Roc (le)** : « le premier homme », le premier nain, maudit par Ewald comme le premier fratricide, vénéré par les nains qui lisent l'Écriture à l'envers : *si Ewald l'a maudit, c'est qu'il avait raison.*
+
+---
+
 ## Argot de la Cité
 
 - **Le Registre** : surnom populaire du Flumen Registratum, souvent utilisé avec méfiance.
